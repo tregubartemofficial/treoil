@@ -52,7 +52,7 @@ const metaDesc =
     />
 
     <article class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,340px),1fr))] items-start gap-10">
-      <div class="grid aspect-square place-items-center rounded-panel bg-white p-6">
+      <div class="relative aspect-square overflow-hidden rounded-panel bg-white">
         <Image
           src={img}
           alt={p.title}
@@ -60,7 +60,7 @@ const metaDesc =
           sizes="(width >= 900px) 480px, 90vw"
           loading="eager"
           fetchpriority="high"
-          class="h-auto max-h-full w-auto object-contain mix-blend-multiply"
+          class="absolute inset-0 size-full object-contain p-8 mix-blend-multiply"
         />
       </div>
       <div class="flex flex-col gap-4">
