@@ -40,9 +40,9 @@ const itemList = {
     <Breadcrumbs items={[{ name: "Головна", href: "/" }, { name: "Каталог" }]} />
     <h1 class="text-[clamp(30px,4vw,44px)]">Каталог олив і мастил</h1>
 
-    <div class="mt-2 flex flex-wrap items-start gap-8">
+    <div class="mt-2 flex flex-col gap-6 min-[900px]:grid min-[900px]:grid-cols-[260px_minmax(0,1fr)] min-[900px]:items-start min-[900px]:gap-8">
       <details
-        class="group flex-[1_1_220px] rounded-card bg-white min-[900px]:sticky min-[900px]:top-4 min-[900px]:max-w-65"
+        class="group rounded-card bg-white shadow-[0_4px_20px_rgb(10_16_51/0.06)] min-[900px]:sticky min-[900px]:top-4 min-[900px]:max-h-[calc(100dvh-2rem)] min-[900px]:overflow-y-auto"
         data-filters-panel
         open
       >
@@ -75,12 +75,16 @@ const itemList = {
           </svg>
         </summary>
         <form class="flex flex-col gap-5 px-5 pb-5 min-[900px]:pt-5" aria-label="Фільтри" data-filters>
+          <p class="hidden items-center gap-2 text-lg font-bold min-[900px]:flex">
+            Фільтри
+            <span class="rounded-full bg-primary px-2 text-xs leading-5 text-white" hidden data-active-count-desktop></span>
+          </p>
           {groups.map((g) => (
-            <fieldset class="m-0 flex flex-wrap gap-x-3 gap-y-0.5 border-0 p-0">
-              <legend class="mb-1.5 p-0 font-bold">{g.legend}</legend>
+            <fieldset class="m-0 flex flex-wrap gap-2 border-0 p-0">
+              <legend class="mb-2 p-0 text-sm font-bold tracking-wide text-muted uppercase">{g.legend}</legend>
               {g.options.map((o) => (
-                <label class="flex min-h-10 flex-[1_0_45%] cursor-pointer items-center gap-2 whitespace-nowrap">
-                  <input class="size-5 accent-primary" type="checkbox" name={g.key} value={o.value} />
+                <label class="inline-flex min-h-10 cursor-pointer items-center rounded-full border border-line bg-white px-3.5 text-[15px] whitespace-nowrap transition-colors select-none hover:border-primary has-checked:border-primary has-checked:bg-primary has-checked:text-white has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-primary">
+                  <input class="sr-only" type="checkbox" name={g.key} value={o.value} />
                   <span>{o.label}</span>
                 </label>
               ))}
@@ -118,7 +122,7 @@ const itemList = {
   const empty = document.querySelector<HTMLElement>("[data-empty]")!;
   const keys = ["type", "brand", "viscosity"] as const;
   const panel = document.querySelector<HTMLDetailsElement>("[data-filters-panel]")!;
-  const activeBadge = document.querySelector<HTMLElement>("[data-active-count]")!;
+  const badges = [...document.querySelectorAll<HTMLElement>("[data-active-count], [data-active-count-desktop]")];
 
   // Collapsed on phones, always open on desktop (summary is hidden there).
   // Rendered open so the filters stay usable without JS.
@@ -141,8 +145,10 @@ const itemList = {
     }
     count.textContent = `Знайдено: ${shown}`;
     const active = keys.reduce((n, k) => n + sel[k].length, 0);
-    activeBadge.textContent = String(active);
-    activeBadge.hidden = active === 0;
+    for (const b of badges) {
+      b.textContent = String(active);
+      b.hidden = active === 0;
+    }
     empty.hidden = shown > 0;
     if (updateUrl) {
       const params = new URLSearchParams();

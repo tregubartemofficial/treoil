@@ -14,7 +14,7 @@ const { product: p } = Astro.props;
   data-type={p.type}
   data-viscosity={p.viscosity.join(" ")}
 >
-  <div class="grid aspect-4/3 place-items-center rounded-[18px] bg-soft p-3">
+  <div class="relative aspect-square overflow-hidden rounded-[18px] bg-soft">
     <Image
       src={productImage(p)}
       alt=""
@@ -22,7 +22,7 @@ const { product: p } = Astro.props;
       sizes="220px"
       loading="lazy"
       decoding="async"
-      class="h-auto max-h-full w-auto object-contain mix-blend-multiply"
+      class="absolute inset-0 size-full object-contain p-5 mix-blend-multiply"
     />
   </div>
   <div class="flex flex-wrap gap-1.5">
