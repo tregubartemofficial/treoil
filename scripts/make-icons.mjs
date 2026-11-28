@@ -24,7 +24,7 @@ const og = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" hei
   <text x="80" y="370" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#fff">TREOIL</text>
   <text x="80" y="450" font-family="Helvetica, Arial, sans-serif" font-size="44" fill="#dbe2ff">Оливи та мастила для бізнесу</text>
   <text x="80" y="510" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#dbe2ff">Texaco · Unil · Prista · Orlen — доставка по Україні</text>
-  <text x="80" y="605" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#c9d3e0">treoil.vn.ua · 063 734 11 69</text>
+  <text x="80" y="605" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#c9d3e0">treoil.vn.ua · 067 724 04 65</text>
 </svg>`);
 await sharp(og).png().toFile("public/og.png");
 console.log("icons done");
