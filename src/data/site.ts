@@ -10,7 +10,7 @@ export const site = {
   ],
   email: "tregub.vin@gmail.com",
   address: {
-    street: "вул. Максимовича, 10",
+    street: "вул. Праведників світу, 10",
     city: "Вінниця",
     region: "Вінницька область",
     country: "UA",
