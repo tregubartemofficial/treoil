@@ -12,6 +12,7 @@ export interface Product {
   image: string;
   description: string[];
   specifications: string[];
+  packaging?: string;
 }
 
 export const typeLabels: Record<ProductType, string> = {

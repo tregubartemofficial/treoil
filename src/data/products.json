@@ -4,18 +4,18 @@
     "title": "Prista Ultra Plus 5W-40",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["5W-40"],
+    "viscosity": [
+      "5W-40"
+    ],
     "image": "prista/ultra plus 5W40.jpg",
     "description": [
       "PRISTA ULTRA PLUS в'язкістю 5W-40 - повністю 100% синтетичне автомобільне моторне масло, яке проводиться за останніми технологіями. Підходить в бензинові, дизельні і мотори з турбонаддувом. Рекомендовано для автомобілів: BMW, Mercedes Benz, KIA, Hyundai, Honda, Opel, які оснащені фільтрами саж (Diesel Particular Filter) і новітніми каталізаторами (TWC). Відповідає двигунів з екологічними нормами Євро4 & евро5."
     ],
     "specifications": [
-      "ACEA C2/C3",
+      "ACEA C3",
       "API SN",
-      "BMW Longlife-04",
       "GM GMW 16177, GM-LL-A-025/GM-LL-B-025",
-      "MB 229.51/229.52/229.31",
-      "VW 505 01/ 505 00"
+      "MB 229.51/229.31"
     ]
   },
   {
@@ -23,7 +23,9 @@
     "title": "Prista Ultra Plus 5W-30",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["5W-30"],
+    "viscosity": [
+      "5W-30"
+    ],
     "image": "prista/ultra plus 5W30.jpg",
     "description": [
       "Всесезонні синтетичні моторні оливи останнього покоління, сумісні з каталізаторами та спеціально розроблені для потужних бензинових та дизельних двигунів легкових автомобілів BMW, MB, Renault, Nissan, Opel, Hyundai, KIA, Honda та легковантажних автомобілів (в т.ч. джипів, мікроавтобісів тощо), що обладнані сажовими фільтрами (DPF) та трьохкомпонентними каталітичними нейтралізаторами (TWC), для яких рекомендується використання олив категорії ACEA C3."
@@ -33,8 +35,8 @@
       "API SN",
       "BMW Longlife-04",
       "GM GMW 16177, GM-LL-A-025/GM-LL-B-025",
-      "MB 229.51/229.52/229.31",
-      "VW 505 01/ 505 00"
+      "MB-Approval 229.51/229.52, MB 229.31",
+      "VW 505 01/505 00"
     ]
   },
   {
@@ -42,7 +44,9 @@
     "title": "Prista Leader 10W-40",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "prista/leader 10W40.jpg",
     "description": [
       "Олива Prista® Lеаder TD 10W-40 призначена для використання в сучасних дизельних та бензинових двигунах з безпосереднім впорскуванням палива під високим тиском та турбонаддувом легкових та легковантажних автомобілів. Продукт спеціально розроблений для забезпечення надійного та тривалого захисту двигуна від зносу відповідно до вимог найбільших виробників оригінального устаткування."
@@ -51,7 +55,7 @@
       "ACEA A3/B4",
       "API CF/SN",
       "MB 229.3",
-      "VW 502 00/505 00",
+      "VW 501 01/505 00",
       "RN 0710/0700",
       "PSA B71 2300-14",
       "JASO MA-2"
@@ -62,31 +66,42 @@
     "title": "Prista Super 10W-40",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "prista/super 10W40.jpg",
     "description": [
       "Всесезонна моторна олива Prista® Super 10W-40 призначена для використання в сучасних бензинових двигунах легкових та леговантажних автомобілів. Також олива може використовуватись в двигунах легкових автомобілів, пристосованих для роботи на газовому паливі (пропан-бутані)."
     ],
-    "specifications": ["ACEA A3/B3", "API SL/CF", "MB 229.1", "VW501 01/ 505 00", "JASO MA/MA-2"]
+    "specifications": [
+      "ACEA A3/B3",
+      "API SL/CF",
+      "MB 229.1",
+      "VW 501 01/505 00",
+      "JASO MA/MA-2"
+    ]
   },
   {
     "slug": "prista-shpd-vds-3-10w-40",
     "title": "Prista SHPD VDS-3 10W-40",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "prista/SHPD.jpg",
     "description": [
       "Prista® SHPD VDS-3 10W-40 призначена для змащування дизельних двигунів з високою номінальною потужністю вантажівок, автобусів, дорожньо-будівельної та сільськогосподарської техніки, що відповідає екологічним стандартам вмісту шкідливих речовин у відпрацьованих газах Euro I - Euro V та працює в дуже складних умовах та при високих навантаженнях. Олива підходить для використання в двигунах автомобілів без сажових фільтрів та в більшості двигунів автомобілів, обладнаних системами рециркуляції відпрацьованих газів (EGR) та каталітичними системами доочищення вихлопних газів (SCR NOx)."
     ],
     "specifications": [
       "ACEA E7",
-      "API CI-4/SL",
+      "API CI-4/CH-4/SL",
+      "Daimler Trucks DTFR 15B110",
       "MB 228.3",
       "MAN M 3275-1",
       "Volvo VDS-3",
       "Renault Trucks RLD/RLD-2",
-      "Cummins 200 76/77/78",
+      "Cummins CES 20076/77/78",
       "Caterpillar ECF-2, ECF-1-a",
       "Mack EO-N, EO-M Plus",
       "MTU Type 2",
@@ -100,23 +115,28 @@
     "title": "Prista UHPD 10W-40",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "prista/UHPD 10W40.jpg",
     "description": [
       "Олива Prista® UHPD 10W-40 рекомендована для використання в найсучасніших моделях дизельних двигунів з системами турбонаддуву та з подовженими інтервалами заміни оливи вантажних автомобілів та автобусів, що працюють в надзвичайно складних умовах експлуатації. Для вибору оптимального інтервалу заміни оливи необхідно дотримуватись рекомендацій виробника автомобіля для відповідного експлуатаційного рівня."
     ],
     "specifications": [
-      "ACEA E6/E7",
-      "API CI-4",
-      "MB 228.51*, 226.9",
-      "MAN M 3477, М3271-1",
-      "Volvo VDS-3",
-      "Renault Trucks RLD-2",
+      "ACEA E6/E7/E8/E9/E11",
+      "API CK-4/CI-4 Plus",
+      "Daimler Trucks DTFR 15C110, DTFR 15C100",
+      "MB 228.51/228.31",
+      "MAN M 3775",
+      "Volvo VDS-4.5",
+      "Renault Trucks RLD-3",
       "MTU Type 3.1",
-      "Deutz DQC IV-10LA",
-      "Mack EO-N",
-      "Cummins CES 20076/77",
-      "JASO DH-2"
+      "Deutz DQC IV-18LA",
+      "Mack EOS-4.5",
+      "Cummins CES 20086",
+      "Caterpillar ECF-3",
+      "JASO DH-2",
+      "Detroit Diesel DDC 93K222"
     ]
   },
   {
@@ -124,19 +144,28 @@
     "title": "Prista Super HD 15W-40",
     "brand": "Prista",
     "type": "motor",
-    "viscosity": ["15W-40"],
+    "viscosity": [
+      "15W-40"
+    ],
     "image": "prista/super HD 15W40.jpg",
     "description": [
       "Моторні оливи Prista® Super призначені для використання у високонавантажених дизельних двигунах старшого покоління з та без турбонаддуву вантажівок, автобусів, сільськогосподарської та будівельної техніки, що працює в умовах змінних навантажень та широкому діапазоні температур. Можуть також використовуватись для змащування бензинових двигунів автомобілів, для яких рекомендується використання олив категорії API SF."
     ],
-    "specifications": ["ACEA E2", "API CF-4/CF/SF/SG", "Allison C3", "Caterpillar TO-2"]
+    "specifications": [
+      "ACEA E2",
+      "API CF-4/CF/SF/SG",
+      "Allison C3",
+      "Caterpillar TO-2"
+    ]
   },
   {
     "slug": "prista-stou",
     "title": "Prista STOU",
     "brand": "Prista",
     "type": "gear",
-    "viscosity": ["10W-30"],
+    "viscosity": [
+      "10W-30"
+    ],
     "image": "prista/STOU.jpg",
     "description": [
       "Оливи Prista® STOU мають широкий спектр застосування та можуть використовуватись в двигунах, коробках передач, диференціалах, мокрих гальмах, зчепленнях та гідравлічних системах сучасних тракторів та машин. Оливи Prista® STOU також можуть застосовуватись в деяких позашляхових машинах, що використовуються в будівництві."
@@ -145,14 +174,16 @@
       "ACEA E2",
       "API CG-4/CF-4/CF/CE/SF",
       "API GL-4",
-      "MB 228.3/228.1/227.1",
+      "Daimler Truck DTFR 15B110",
+      "MB 228.3, 228.1/227.1",
       "MAN 271",
+      "MIL-L 2104D",
       "Ford M2C159-B",
       "John Deere JDM J27",
       "Massey Ferguson CMS M1139/M1144/M1145",
-      "Allison C-4 (Automatic transmission applications)",
+      "Allison C-4",
       "ZF TE-ML 06B/06C/06D/07B",
-      "Caterpillar TO-2 TO-2"
+      "Caterpillar TO-2"
     ]
   },
   {
@@ -171,21 +202,14 @@
       "Allison C-4",
       "Caterpillar TO-2",
       "Case IH MS 1210",
-      "Case New",
-      "Holland",
-      "MAT3540/MAT3525/",
-      "MAT3509/MAT3505",
-      "Fendt Suitable for use",
-      "Ford New",
-      "Holland FNHA 2C-200.00/201.00",
-      "Ford ESN-M2C86-B(C)/ESNM2C134-D",
+      "Case New Holland MAT3540/MAT3525/MAT3509/MAT3505",
+      "Fendt (suitable for use)",
+      "Ford New Holland FNHA 2C-200.00/201.00",
+      "Ford ESN-M2C86-B(C)/ESN-M2C134-D",
       "John Deere JDM J20C/D",
       "Kubota UDT Fluid",
-      "Massey",
-      "Ferguson",
-      "CMS M1145/M1143/",
-      "M1141/M1135",
-      "VCE WB 101",
+      "Massey Ferguson CMS M1145/M1143/M1141/M1135",
+      "Volvo Std 1273, 03-97303 WB 101",
       "ZF TE-ML 03E/05F/06K/17E/21F"
     ]
   },
@@ -199,7 +223,13 @@
     "description": [
       "Prista® 2T Extra - напівсинтетична олива для двотактних двигунів. Перед використанням змішується з паливом. Призначена для двотактних бензинових двигунів легкових автомобілів, що працюють на етилованому та неетилованому бензині, мопедів, снігоходів, бензопил, мотоциклів, скутерів, мотокультиваторів та ін."
     ],
-    "specifications": []
+    "specifications": [
+      "ISO L-EGD",
+      "JASO FB/FD",
+      "API TC",
+      "Piaggio Hexagon",
+      "TISI (Thailand Industry Standards Institute)"
+    ]
   },
   {
     "slug": "prista-4t",
@@ -211,28 +241,35 @@
     "description": [
       "Моторні всесезонні оливи Prista® 4T призначені для найсучасніших чотиритактних бензинових двигунів мотоциклів з системами повітряного та водяного охолодження, для яких рекомендуються оливи категорії якості АРI SL та JASO MA."
     ],
-    "specifications": ["JASO MA/MA-2", "API SL"]
+    "specifications": [
+      "JASO MA/MA-2",
+      "API SL/CF"
+    ]
   },
   {
     "slug": "prista-ultragear-synthetic-75w-80-75w-90",
     "title": "Prista Ultragear Synthetic 75W-80 / 75W-90",
     "brand": "Prista",
     "type": "gear",
-    "viscosity": ["75W-80", "75W-90"],
+    "viscosity": [
+      "75W-80",
+      "75W-90"
+    ],
     "image": "prista/ultragear 75W80.jpg",
     "description": [
       "Високоякісні оливи Prista® Ultragear Synthetic призначені для змащування усіх видів зубчатих передач – циліндричних, спірально-конічних, черв'ячних та гіпоїдних передач моторних транспортних засобів та промислового обладнання, що працюють у дуже складних умовах експлуатації та при високих швидкостях ковзання."
     ],
     "specifications": [
       "API GL-5/GL-4/MT-1",
-      "MAN 341 Type Z2, 342 Type M2",
-      "Mack GO-J",
-      "Renault",
-      "note technique B0032/2 annex 3 ZF TE-ML 02B/08/17B DAF -",
-      "API GL-5 or MIL-PRF-2105E axle",
-      "Iveco MIL-PRF-2105E axle",
-      "MIL - PRF-2105E",
-      "Tatra - TDS 100/40"
+      "MAN 341 Type Z2 (75W-80, 75W-90); 342 Type M2 (75W-90)",
+      "Renault note technique B0032/2 annex 3 (75W-80)",
+      "ZF TE-ML 02B/08/17B (75W-80)",
+      "ZF TE-ML 02B/05A/07A/08/12L/16B/17B/21B (75W-90)",
+      "Mack GO-J (75W-90)",
+      "DAF: API GL-5 or MIL-PRF-2105E axle (75W-90)",
+      "Iveco MIL-PRF-2105E axle (75W-90)",
+      "MIL-PRF-2105E (75W-90)",
+      "Tatra TDS 100/40 (75W-90)"
     ]
   },
   {
@@ -247,12 +284,12 @@
     ],
     "specifications": [
       "GM Dexron IIIH",
-      "Allison C4",
-      "MB 236.2",
-      "Ford Mercon Meet the requirements",
-      "Ford ESP–M2C166-H,",
-      "ESP–M2C138-CJ",
-      "Caterpillar TO-2"
+      "Allison C4 (TES-228); TES-389",
+      "MB 236.2, DTFR 13C120",
+      "Caterpillar TO-2",
+      "Ford Mercon (meets requirements)",
+      "Ford ESP-M2C166-H, ESP-M2C138-CJ",
+      "Volvo CE 97340, CE 97341"
     ]
   },
   {
@@ -260,12 +297,24 @@
     "title": "Prista EP SAE 80W-90 / 85W-90 / 85W-140",
     "brand": "Prista",
     "type": "gear",
-    "viscosity": ["80W-90", "85W-90", "85W-140"],
+    "viscosity": [
+      "80W-90",
+      "85W-90",
+      "85W-140"
+    ],
     "image": "prista/EP.jpg",
     "description": [
       "Трансмісійні оливи Prista® EP застосовуються у механічних коробках передач автомобілів, картерах задніх мостів та диференціалах, для яких рекомендовані оливи з ЕР властивостями експлуатаційного рівня GL-5 по API."
     ],
-    "specifications": []
+    "specifications": [
+      "API GL-5",
+      "ISO 6743/6 ISO-L-CKT",
+      "MAN 342 Type M1, 342 Type M-2 (80W-90, 85W-90); 342 Type M-1 (85W-140)",
+      "ZF TE-ML 05A/07A/08/12E/16B/16C/17B/19B (80W-90, 85W-90)",
+      "ZF TE-ML 05A/07A/08/12E/16C/16D (85W-140)",
+      "Volvo STD 1273.10",
+      "MIL-L-2105D (80W-90, 85W-140)"
+    ]
   },
   {
     "slug": "prista-antifreeze-long-life",
@@ -278,18 +327,20 @@
       "Prista® Antifreeze Long Life призначений для захисту від замерзання, перегріву та корозії двигунів внутрішнього згоряння легкових та вантажних автомобілів, автобусів, позашляхової техніки, стаціонарних та судових двигунів тощо. Перед застосуванням необхідно розбавити дистильованою водою. Окрім традиційних двигунів антифриз особливо підходить для використання у високотехнологічних двигунах, для яких велике значення має захист алюмінієвих деталей від високотемпературної корозії."
     ],
     "specifications": [
-      "ASTM D 3306/D 4340/D 6210",
+      "ASTM D 3306/D 4985",
+      "SAE J 1034",
+      "JIS K 2234",
+      "NATO S-759",
+      "CUNA NC 956-16",
+      "Daimler Trucks DTFR 29C110",
       "MB 325.3",
       "MAN 324 Type SNF",
-      "SAE J 1034",
-      "VW TL 774-D (G12); TL774-F (G12+)",
-      "VOLVO 1286083",
+      "VW TL 774-D (G12); TL 774-F (G12+)",
+      "Volvo VCS",
       "MTU MTL 5048",
-      "OPEL GM 6277M",
+      "Opel GM 6277M (+B0040 1065)",
       "Ford WSS-M97B44-D",
-      "Deutz DQC CB-14",
-      "Cummins IS series, N14; CES 14439; CES 14603",
-      "John Deere JDM H5"
+      "FVV Heft R443"
     ]
   },
   {
@@ -302,7 +353,10 @@
     "description": [
       "PRISTA® Antifreeze – готовий до застосування антифриз, призначений для використання протягом усього року, виготовляється на основі етиленгліколю та пакету присадок на основі органічних (моно- та дикарбонових) кислот без силікатів. Prista® Antifreeze призначений для захисту від замерзання, перегріву та корозії усіх видів двигунів внутрішнього згоряння автомобілів, автобусів, позашляхової техніки, стаціонарних двигунів тощо. Продукт готовий до використання і не потребує розведення водою, забезпечуючи захист від замерзання* при температурі навколишнього середовища до мінус 40°С."
     ],
-    "specifications": ["BS 6580", "ASTM D 3306"]
+    "specifications": [
+      "BS 6580",
+      "ASTM D 3306"
+    ]
   },
   {
     "slug": "prista-km",
@@ -314,7 +368,9 @@
     "description": [
       "Оливи PRISTA® KM призначені для змащування опалубки при виробництві бетонних, залізобетонних та газобетонних виробів та конструкцій, полегшують виймання з опалубки та збереження форми виробів."
     ],
-    "specifications": ["ISO 3448 VG 10, VG 15"]
+    "specifications": [
+      "ISO 3448 VG 10, VG 15"
+    ]
   },
   {
     "slug": "prista-mnp",
@@ -327,12 +383,12 @@
       "Оливи для направляючих металообробних машин Prista® MNP призначені для змащування горизонтальних (Prista® MNP 68) та вертикальних (Prista® MNP 220) направляючих, підшипників ковзання металообробних машин."
     ],
     "specifications": [
-      "ISO 3448 68, 150, 220",
-      "ISO 6743/13 ISO-L-G",
-      "Cincinnati",
-      "Milacron P-47, P-50,",
-      "DIN 51524 Part 2-HLP",
-      "DIN 51517 Part 3-CLP"
+      "ISO 6743/13 ISO-L-GA, GB",
+      "ISO 11158 HG (VG 68)",
+      "DIN 51502 CGLP",
+      "Fives Cincinnati P-47 (VG 68), P-50 (VG 220)",
+      "DIN 51517 Part 3 (CLP)",
+      "DIN 51524 Part 2 (HLP) (VG 68)"
     ]
   },
   {
@@ -346,12 +402,15 @@
       "Гідравлічні оливи PRISTA® MHM-b призначені для гідростатичних систем змащування та механізмів тертя з циркуляційною системою змащування, в яких рекомендується використання олив з високою стійкістю до окислення, хорошими антикорозійними, покращеними протизносними та протизадирними властивостями."
     ],
     "specifications": [
+      "ISO 3448 VG 15, 22, 32, 46, 68, 100",
       "ISO 6743/4 ISO-L-HM",
-      "ISO 3448 VG 10, 15, 22, 32, 46, 68, 100",
       "ISO 11158 HM",
       "DIN 51524 Part 2 (HLP)",
-      "Muller Weingarten Brugger pass performance tests",
-      "Vickers 104C vane pump test ( IP 281/85)"
+      "Parker (Denison) HF-0, HF-1 & HF-2",
+      "Eaton E-FDGN-TB002-E",
+      "Fives Cincinnati P-68 (VG 32), P-69 (VG 68), P-70 (VG 46)",
+      "ASTM D6158 HM",
+      "AIST (US Steel) 126, 127 (VG 32, 46, 68)"
     ]
   },
   {
@@ -364,7 +423,12 @@
     "description": [
       "Призначена для змащування підшипників ковзання та кочення як в централізованих, так і в індивідуальних системах змащення, зубчатих передач та інших механізмів, що працюють у важких умовах експлуатації (в присутності води та солей), в умовах тривалих ударних навантажень. Можуть також застосовуватись в підшипниках кочення великих розмірів гірничодобувної, будівельної, сільськогосподарської та суднової техніки, що працює в несприятливих умовах."
     ],
-    "specifications": []
+    "specifications": [
+      "NLGI 2",
+      "ISO 6743/9 ISO-L-XBDIB 2",
+      "DIN 51502, DIN 51825 KP 2 N-20",
+      "ASTM D 4950 GC-LB"
+    ]
   },
   {
     "slug": "prista-lithium-ep",
@@ -376,53 +440,76 @@
     "description": [
       "Мастила Prista® Lithium EP призначені для змащування підшипників ковзання та кочення, шарнірних з'єднань та інших механізмів, що працюють в умовах високого тиску, ударних навантажень та вібрацій. Рекомендуються для універсального застосування у промисловому обладнанні, що працює у важких та несприятливих умовах експлуатації, таких, як тривалі ударні навантаження, високі обороти та вологість, широкий температурний діапазон. Мастила можуть використовуватись для змащування латунних та антифрикційних однорядних радіальних підшипників прокатних станів, передач гвинт-гайка, різальних пристроїв, пресів та ліній різання прокату, а також в інших металообробних операціях."
     ],
-    "specifications": ["ISO 6743/9 ISO-L-XBDIB 2", "DIN 51502, DIN 51825 KP 2 N-20", "ASTM D 4950 GC-LB"]
+    "specifications": [
+      "NLGI 1, 2, 3",
+      "ISO 6743/9 ISO-L-XCCHB 1(2,3)",
+      "DIN 51502, DIN 51825 KP 2(1) K-30, KP 3 K-25"
+    ]
   },
   {
     "slug": "unil-gi-v9-5w50",
     "title": "Unil GI-V9 5W50",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["5W-50"],
+    "viscosity": [
+      "5W-50"
+    ],
     "image": "unil/GI-V9.jpg",
     "description": [
       "GI-V9 - це високоефективна всесезонна мастило, що покриває великий діапазон вязкостей і температур, що забезпечує високий захист від зносу, а також зниження внутрішніх непорозумінь. GI-V9 особливо рекомендується для змащування більшості сучасних автомобільних двигунів (бензинових або дизельних, атмосферних, з турбонаддувом або багатоклапанних двигунами), які працюють з будь-яким видом палива і при будь-яких умовах: гонок, міських доріг, автомагістралей, а також в умовах експлуатації з частими зупинками . GI-V9 - це високотехнологічна мастило, що відповідає вимогам всіх автомобілістів."
     ],
-    "specifications": ["ACEA A3/B4-12", "API SL/CF", "MB 229.1", "VW 502.00/505.00"]
+    "specifications": [
+      "ACEA A3/B4",
+      "API SL, CF-4",
+      "MB 229.1, MB 229.3",
+      "VW 502.00, VW 505.00"
+    ]
   },
   {
     "slug": "unil-opaljet-16-s-10w40",
     "title": "Unil OPALJET 16 S 10W40",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "unil/OPALJET 16 S 10W40.jpg",
     "description": [
       "OPALJET 16 S 10W40 - синтетичне масло для бензинових і дизельних двигунів легкових автомобілів на всіх режимах експлуатації. Відповідає найжорсткішим вимогам сучасних автомобілів."
     ],
-    "specifications": ["ACEA A3/B4-12", "API CF/SM", "MB 229.1", "RN 0700", "VW 501.01/505.00"]
+    "specifications": [
+      "ACEA A3/B4",
+      "API CF-2, SM",
+      "MAN 271",
+      "MB 228.1, MB 229.1",
+      "MTU Cat 1",
+      "Renault RN 700",
+      "VW 501.01, VW 505.00",
+      "Volvo VDS"
+    ]
   },
   {
     "slug": "unil-opaljet-24-s-5w40",
     "title": "Unil OPALJET 24 S 5W40",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["5W-40"],
+    "viscosity": [
+      "5W-40"
+    ],
     "image": "unil/OPALJET 24 S 5W40.jpg",
     "description": [
       "Opaljet 24S 5W40, 100% синтетичне масло для бензинових і дизельних двигунів легкових автомобілів на всіх режимах експлуатації. Відповідає найжорсткішим вимогам сучасних автомобілів."
     ],
     "specifications": [
-      "ACEA A3/B4-04",
-      "API CF/SN",
-      "BMW Longlife 01",
-      "FIAT 9.55535-H2/9.55535-M2/9.55535-N2/9.55535-Z2",
-      "GM-LL A-025/B-025",
-      "MB 226.5/229.3",
-      "PORSCHE A 40",
-      "PSA B 71 2296",
-      "VW 502.00/505.00",
-      "RN700/RN710"
+      "ACEA A3/B4",
+      "API SN, CF-4",
+      "Fiat 9.55535-H2, 9.55535-M2, 9.55535-N2",
+      "GM-LL A-025, GM-LL B-025",
+      "MB 226.5, MB 229.3",
+      "Porsche A40",
+      "PSA B71 2296",
+      "VW 502.00, VW 505.00",
+      "Renault RN 700, RN 710"
     ]
   },
   {
@@ -430,22 +517,22 @@
     "title": "Unil OPALJET ENERGY 3 5W30/0W30",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["5W-30", "0W-30"],
+    "viscosity": [
+      "5W-30",
+      "0W-30"
+    ],
     "image": "unil/OPALJET ENERGY 3 5W30.jpg",
     "description": [
       "OPALJET ENERGY 3 5W30 - 100% синтетичне масло, спеціально розроблене для сучасних автомобілів, з широким спектром використання. OPALJET ENERGY 3 гарантує ідеальний захист навіть для самих потужних двигунів."
     ],
     "specifications": [
-      "ACEA A3/B3 -12",
-      "ACEA A3/B4-12/C2-12/C3-16",
-      "API CF/SN",
-      "BMW Longlife 01/01 FE",
-      "BMW Longlife 04",
-      "CHRYSLER MS 11106",
-      "FIAT 9,55535-S1/9.55535-S2",
-      "MB 229.31/229.51",
-      "PORSCHE C 30",
-      "VW 502.00/503.00/503.01/504.00/505.01/506.00/506.01/507.00"
+      "ACEA C2-16, C3, A5/B5",
+      "API SN, CF-4",
+      "BMW Longlife 01, Longlife 01 FE, Longlife 04",
+      "Chrysler MS 11106",
+      "MB 229.31, 229.51, 229.52",
+      "Porsche C30",
+      "VW 502.00/503.00/503.01/505.00/505.01/506.00"
     ]
   },
   {
@@ -453,23 +540,18 @@
     "title": "Unil OPALJET LONGLIFE 3 5W30",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["5W-30"],
+    "viscosity": [
+      "5W-30"
+    ],
     "image": "unil/OPALJET LONGLIFE 3 5W30.jpg",
     "description": [
       "Opaljet Longlife 3 5W30 розроблено для бензинових і дизельних двигунів легкових автомобілів на всіх режимах експлуатації. Відповідає найжорсткішим вимогам сучасних автомобілів, особливо новим двигунам BMW, Mercedes і Volvo"
     ],
     "specifications": [
-      "ACEA C3-16/C2-16",
-      "API CF/SN",
-      "BMW Longlife 01/04",
-      "CHRYSLER MS 11106",
-      "DEXOS 2",
-      "Ford WSS M2C 913B",
-      "FIAT 9.55535-S1/9.55535-S2",
-      "MB 229.31/229.5/229.51/229.52",
-      "PSA B 71 2290",
-      "STJLR.03.5004",
-      "VW 502.00/505.00/505.01"
+      "GM dexos2",
+      "MB-Approval 229.51",
+      "MB-Approval 229.52",
+      "VW 505.00/505.01"
     ]
   },
   {
@@ -477,40 +559,50 @@
     "title": "Unil OPALJET POWER 5W30",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["5W-30"],
+    "viscosity": [
+      "5W-30"
+    ],
     "image": "unil/OPALJET POWER 5W30.jpg",
     "description": [
       "Opaljet Power 5W30 Новітнє 100% синтетичне паливозберігаючі моторне масло для бензинових і дизельних двигунів відповідає стандарту ACEA C1."
     ],
-    "specifications": ["ACEA A5", "B5-16"]
+    "specifications": [
+      "ACEA A5/B5-16",
+      "API SL/CF",
+      "Chrysler MS 11106",
+      "Ford WSS-M2C913-A/B/C/D",
+      "Jaguar STJLR 03.5003",
+      "Mazda",
+      "Renault RN 0700"
+    ]
   },
   {
     "slug": "unil-lcm-800-10w40",
     "title": "Unil LCM 800 10W40",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "unil/LCM 800 10W40.jpg",
     "description": [
       "LCM 800 високоефективне синтетичне моторне масло для важких дизельних двигунів. LCM 800 відповідає технічним характеристикам більшості двигунів Euro IV."
     ],
     "specifications": [
-      "ACEA E4-08/E7-08",
-      "API SL/CI4",
-      "CAT ECF 1-a",
-      "CAT ECF-2",
-      "CUMMINS CES 20076/20077/20078",
-      "DEUTZ DQC IV-10",
+      "ACEA E4-08, E7-08",
+      "API SL, CI-4",
+      "Cummins CES 20076/20077/20078/20085",
+      "Deutz DQC IV-10 LA",
       "DAF HP-2",
-      "GLOBAL DHD-1",
-      "IVECO",
-      "MACK EO-N",
-      "MAN 3277/3377",
-      "MB 228.5",
-      "MTU-category 3",
-      "RVI RLD-2/RXD",
-      "SCANIA LDF2",
-      "Volvo VDS 3"
+      "Global DHD-1",
+      "Iveco",
+      "Mack EO-N",
+      "MAN 3277, MAN 3377",
+      "Daimler DTFR 15B120",
+      "MTU Cat 3",
+      "Renault RVI RXD, RLD-2",
+      "Scania LDF-2",
+      "Volvo VDS-3"
     ]
   },
   {
@@ -518,25 +610,28 @@
     "title": "Unil SUPER ROC 3D 10W40",
     "brand": "Unil",
     "type": "motor",
-    "viscosity": ["10W-40"],
+    "viscosity": [
+      "10W-40"
+    ],
     "image": "unil/SUPER ROC 3D.jpg",
     "description": [
       "SUPER ROC 10W40 є тип 'SHPD' (Високоефективне дизельне масло) масла для важких умов експлуатації. Для громадського транспорту: SUPER ROC 10W40 ідеально підходить для змащення двигунів, що працюють на дизельному паливі з низьким вмістом сірки, які часто присутні в транспортних засобах комунального транспорту. Ці двигуни піддаються дуже важкому навантаженні в жорстких умовах експлуатації і вимагають мастила рівень продуктивності API API CH-4. Для транспорту: SUPER ROC 10W40 було спеціально розроблено для задоволення жорстких вимог до турбодізельним двигунів для професійного використання."
     ],
     "specifications": [
-      "ACEA A3/B3 -12",
-      "ACEA E7 - 12",
-      "ALLISON C4",
-      "API CI-4/SL",
-      "CAT ECF 1",
-      "CUMMINS CES 20076/20077",
-      "MACK EO-M+",
-      "MAN 3275",
-      "MB 228.3/229.1",
-      "MTU Type 2",
-      "RVI RLD",
-      "SCANIA LDF",
-      "Volvo VDS 3"
+      "ACEA A3/B3, E7",
+      "API CI-4, SL",
+      "CAT ECF-1a, ECF-2",
+      "Cummins CES 20076/20077/20078",
+      "Detroit Diesel 93K215",
+      "Deutz DQC III-10 LA",
+      "Global DHD-1",
+      "Mack EO-M+, EO-N",
+      "MAN 3275-1",
+      "Daimler DTFR 15B110",
+      "MTU Cat 2",
+      "Renault RVI RLD-2",
+      "Scania LDF",
+      "Volvo VDS-3"
     ]
   },
   {
@@ -544,34 +639,43 @@
     "title": "Unil GEAR EP 80W85 / 80W90 / 85W140",
     "brand": "Unil",
     "type": "gear",
-    "viscosity": ["80W-85", "80W-90", "85W-140"],
+    "viscosity": [
+      "80W-85",
+      "80W-90",
+      "85W-140"
+    ],
     "image": "unil/GEAR EP 80W85.jpg",
     "description": [
       "Призначено для коробок передач легкових і вантажних автомобілів, сільськогосподарської техніки, землерийної техніки і автонавантажувачів, яким наказано стандарт API GL4. Також підходить для помірно навантажених передач задніх осей, якщо для них досить протизадирних властивостей API GL4."
     ],
-    "specifications": ["API GL4", "MB 235.1", "MAN 341 Type E-1/Z-2", "ZF-TE-ML 02B/16A/17A/19A", "ZF-TE ML 19C/21A"]
+    "specifications": [
+      "API GL-4",
+      "Daimler DTFR 13B100",
+      "MAN 341 Type E-1, Type Z-2",
+      "ZF TE-ML 02B/05F/16A/17A/17E/19A/19C/21A/21F"
+    ]
   },
   {
     "slug": "unil-gerion-ld-75w80",
     "title": "Unil GERION LD 75W80",
     "brand": "Unil",
     "type": "gear",
-    "viscosity": ["75W-80"],
+    "viscosity": [
+      "75W-80"
+    ],
     "image": "unil/GERION LD 75W80.jpg",
     "description": [
       "Gerion LD 75W80 призначений для змащення всіх механічних коробок передач, що вимагають високого рівня продуктивності API GL4 і марки SAE 75W80, особливо для редукторів, які потребують омологації ZF TE-ML 02 L (розширений інтервал заміни масла, близько 300 000 км) і типи редукторів, такі як ZF 9S-109, ZF 9S-1 310 ..."
     ],
     "specifications": [
-      "API GL4",
+      "API GL-4",
       "DAF",
-      "Eaton Extended Drain (300,000 km)",
-      "IVECO",
-      "MAN 341 Type E-3/Z-3/Z-4",
-      "RENAULT (in accordance with RENAULT N.TECHN. B0032/2 ANNEX 3)",
-      "Volvo 97305/97307",
-      "ZF-TE ML 01L",
-      "ZF-TE-ML 02L",
-      "ZF-TE ML 16K"
+      "Eaton extended drain (300 000 km)",
+      "Iveco",
+      "MAN 341 Type E-3, Z-3, Z-4",
+      "Renault B0032/2 annex 3",
+      "Volvo 97305, 97307",
+      "ZF TE-ML 01L/02L/16K"
     ]
   },
   {
@@ -585,20 +689,21 @@
       "MATIC CVT - це 100% синтетична рідина, яка використовується в безперервної змінної передачі (CVT). MATIC CVT підходить для систем CVT з ланцюговим або ремінним газорозподільним механізмом. MATIC CVT сумісна з іншими продуктами CVT на ринку, однак не рекомендується зливати використаний CVT і доповнювати його нерозбавленим CVT для досягнення оптимальної продуктивності."
     ],
     "specifications": [
-      "BMW/MINI EZL 799A (Punch) (belt)",
-      "CHRYSLER MOPAR CVTF +4",
-      "DAIHATSU Ammix CVTF-DC/DFE (belt)",
-      "Dodge CVTF+4",
-      "S-2",
-      "Ford MSC928-A (CFT 23) (belt)",
-      "Ford WSS-M2C933-A (CFT 30) (chain)",
-      "Ford Mercon C (CFT 30) (chain)",
       "GM DEX-CVT",
-      "HONDA HCF-2 (belt)",
-      "Honda HMMF (belt)",
-      "Hyundai SP-III",
-      "Jeep CVTF+4",
-      "S-2"
+      "Chrysler MOPAR CVTF+4, Dodge CVTF+4 / NS-2, Jeep CVTF+4",
+      "Daihatsu Ammix CVTF-DC, CVTF-DFE",
+      "Ford WSS-M2C928-A (CFT23), Mercon C (CFT30)",
+      "Honda HCF-2, HMMF (belt)",
+      "Hyundai SP-III, Kia SP-CVT I, SP-III",
+      "Lexus FE (belt)",
+      "Mazda CVTF 3320",
+      "Daimler DTFR 13C120",
+      "Mitsubishi DiaQueen CVT J1/J4",
+      "Nissan NS-3",
+      "Subaru e-CVT, Lineartronic CV30, CVTF II, High Torque CVTF",
+      "Suzuki CVTF Green 2, CVTF 3320",
+      "Toyota TC",
+      "VW G 052 1"
     ]
   },
   {
@@ -612,38 +717,23 @@
       "Синтетичне масло з тривалим терміном служби для автоматичних коробок передач і деяких гідравлічних систем вантажних і легкових автомобілів, автобусів і промислового транспорту. Також підходить для деяких систем підсилювачів керма і може використовуватися в якості гідравлічного масла HV ISO VG 32. Даний продукт не може бути використаний для безступінчатих трансмісій (CVT)."
     ],
     "specifications": [
-      "AISIN WARNER JWS 3309",
-      "ALLISON C4",
-      "ALLISON TES 295",
-      "BMW/MINI P",
-      "81 22 9 400 272/275/858/859",
-      "BMW/MINI P",
-      "83 22 0 024 359/0 026 922/0 402 413/0 403 248/0 403 249/7 542 290/9 407 765/9 407 807",
-      "CHRYSLER MOPAR ATF +/+2/+3/+4 / AS68RC ATF / SP-III",
-      "ESSO LT 71141",
-      "Ford M2C-166H/M2C-202B",
-      "Ford MERCON V",
-      "Ford P",
-      "XT-2-QDX/XT-2-QSM/XT-5-QM/XT-8-QAW/XT-9-QMM5",
-      "Ford WSS-M2C922-A1",
-      "GM DEXRON III H",
-      "GM P",
-      "19 40 700/19 40 767/21005966 Transaxle/22717466/88900925/9986195/T-IV/Type A suffix A",
-      "HONDA Z1 (excl. CVT)",
-      "HYUNDAI/KIA ATF Red-1K/Genuine ATF/JWS-3309 T-4/ P",
-      "UM040 CH20 Red-1",
-      "IDEMITSU ATF HP",
-      "IDEMITSU K 17",
-      "ISUZU ATF II/III",
-      "ISUZU Genuine ATF",
-      "ISUZU P",
-      "08200-9001",
-      "JAGUAR JLM 20238/20292/21044",
-      "JAGUAR K17/WSS-M2C922-A1",
-      "JASO 1A",
-      "JWS 3309",
-      "MAN 339 type V1, Z1, Z2",
-      "MAN 339 type A/D/F"
+      "GM Dexron III-H",
+      "Ford Mercon, Mercon V",
+      "Chrysler MOPAR ATF+4",
+      "Aisin Warner JWS 3309",
+      "JASO 1A-02",
+      "MAN 339 Type V1, Z2",
+      "Daimler DTFR 13C130/13C160/13C180",
+      "Volvo 97341",
+      "ZF TE-ML 14B, ZF Ecomat",
+      "VW G 052 025/162/990, G 050 162 A2",
+      "BMW/MINI P/N 83 22 9 407 807",
+      "Jaguar JLM 20238, 20292",
+      "Porsche P/N 999 917 547 00",
+      "PSA P/N Z 000169756",
+      "Renault Matic D2",
+      "DAF Allison",
+      "Esso LT 71141, Mobil ATF 3309, Shell LA 2634"
     ]
   },
   {
@@ -657,18 +747,13 @@
       "Масло використовується в автоматичних коробках передач деяких американських і азіатських автомобілів і, завдяки його поліпшеним антифрикційним властивостям, воно забезпечує легке перемикання передач і рульове управління."
     ],
     "specifications": [
-      "DEXRON VI",
-      "ATF M-1375.4/SP-II/SP-III/SP-IV",
-      "ATF Toyota T-IV",
+      "GM Dexron VI",
+      "Рекомендовано: BMW ATF M-1375.4/SP-II, SP-III",
       "Chrysler ATF+4",
-      "Hyundai SP IV",
+      "Hyundai/Kia SP-IV, Hyundai ATF RED-1K",
       "JASO 1A-02",
-      "KIA SP-IV",
-      "MAZDA ATF FZ/FW 6A EL/FW 6AX EL",
-      "MERCON LV",
-      "NISSAN MATIC D/J/K/S",
-      "TOYOTA WS",
-      "ZF 6HP-26"
+      "Mazda ATF FZ, FW 6A EL, FW 6AX EL",
+      "Ford Mercon LV"
     ]
   },
   {
@@ -687,16 +772,8 @@
       "Деякі машинні оливи L-AN також застосовуються для інших цілей, наприклад, в гідравлічних системах."
     ],
     "specifications": [
-      "Bosch Rexroth RE 90220­01 ­ Hydrol ® L­HM/HLP 32, 46, 68",
-      "MAG/ Cincinnati Machine P­68 ­Hydrol ® L­HM/HLP 32",
-      "MAG/ Cincinnati Machine P­70­ Hydrol ® L­HM/HLP 46",
-      "MAG/ Cincinnati Machine P­69 ­ Hydrol ® L­HM/HLP 68",
-      "Denison Hydraulics HF2/HF1/HF0­ Hydrol ® L­HM/HLP 32, 46, 68",
-      "ZETOR (Proxima, Proxima Plus, Proxima Power, Forterra) ­ Hydrol ® L­HM/HLP 32, 46",
-      "FAMUR ­ Hydrol ® L­HM/HLP 68",
-      "Bumech ­ Hydrol ® L­HM/HLP 46, 68",
-      "DIN 51524 Частина 2,",
-      "ISO 6743­4"
+      "ISO 3448 (ISO VG 32)",
+      "DIN 51501"
     ]
   },
   {
@@ -715,16 +792,8 @@
       "Деякі машинні оливи L-AN також застосовуються для інших цілей, наприклад, в гідравлічних системах."
     ],
     "specifications": [
-      "Bosch Rexroth RE 90220­01 ­ Hydrol ® L­HM/HLP 32, 46, 68",
-      "MAG/ Cincinnati Machine P­68 ­Hydrol ® L­HM/HLP 32",
-      "MAG/ Cincinnati Machine P­70­ Hydrol ® L­HM/HLP 46",
-      "MAG/ Cincinnati Machine P­69 ­ Hydrol ® L­HM/HLP 68",
-      "Denison Hydraulics HF2/HF1/HF0­ Hydrol ® L­HM/HLP 32, 46, 68",
-      "ZETOR (Proxima, Proxima Plus, Proxima Power, Forterra) ­ Hydrol ® L­HM/HLP 32, 46",
-      "FAMUR ­ Hydrol ® L­HM/HLP 68",
-      "Bumech ­ Hydrol ® L­HM/HLP 46, 68",
-      "DIN 51524 Частина 2,",
-      "ISO 6743­4"
+      "ISO 3448 (ISO VG 68)",
+      "DIN 51501"
     ]
   },
   {
@@ -738,16 +807,12 @@
       "HYDROL L-HM/HLP гідравлічні оливи для гідростатичних систем, призначені для важких умов експлуатації систем передачі потужності і гідравлічного приводу і управління, тобто гідравлічних трансмісій, регулюючих і керуючих механізмів та іншого подібного обладнання, де переважають важкі умови експлуатації і підвищені температури і вологість навколишнього середовища."
     ],
     "specifications": [
-      "Bosch Rexroth RE 90220­01 ­ Hydrol ® L­HM/HLP 32, 46, 68",
-      "MAG/ Cincinnati Machine P­68 ­Hydrol ® L­HM/HLP 32",
-      "MAG/ Cincinnati Machine P­70­ Hydrol ® L­HM/HLP 46",
-      "MAG/ Cincinnati Machine P­69 ­ Hydrol ® L­HM/HLP 68",
-      "Denison Hydraulics HF2/HF1/HF0­ Hydrol ® L­HM/HLP 32, 46, 68",
-      "ZETOR (Proxima, Proxima Plus, Proxima Power, Forterra) ­ Hydrol ® L­HM/HLP 32, 46",
-      "FAMUR ­ Hydrol ® L­HM/HLP 68",
-      "Bumech ­ Hydrol ® L­HM/HLP 46, 68",
-      "DIN 51524 Частина 2,",
-      "ISO 6743­4"
+      "DIN 51524 Part 2 (HLP)",
+      "ISO 6743-4 (L-HM)",
+      "Bosch Rexroth RE 90220-01",
+      "Fives Cincinnati P-68 (32), P-70 (46), P-69 (68)",
+      "Parker Denison HF-0/HF-1/HF-2",
+      "Zetor (Proxima, Forterra) — 32, 46"
     ]
   },
   {
@@ -766,7 +831,10 @@
       "• зв'язків та напрямних машин, а також інших механізмів обладнання,",
       "• підшипників ковзання, що працюють у допустимих інтервалах температур"
     ],
-    "specifications": ["DIN 51 502: KP2N-30", "ISO 6743-9: CDEA-2"]
+    "specifications": [
+      "DIN 51502: KP2N-30",
+      "ISO 6743-9: CDEA-2"
+    ]
   },
   {
     "slug": "orlen-liten-ep-2",
@@ -778,6 +846,119 @@
     "description": [
       "Пластичні мастила Liten® EP призначені для змащування підшипників кочення, що працюють при високих навантаженнях, а також підшипники працюють в умовах ударних навантажень. Інтервал робочих температур мастил: від -20 ° C до +120 ° C, також при дії води."
     ],
-    "specifications": ["DIN 51 502: KP2K-20", "ISO 6743-9: BCHB-2"]
+    "specifications": [
+      "DIN 51502: KP2K-20",
+      "ISO 6743-9: BCHB-2"
+    ]
+  },
+  {
+    "slug": "texaco-havoline-prods-v-5w-30",
+    "title": "Texaco Havoline ProDS V 5W-30",
+    "brand": "Texaco",
+    "type": "motor",
+    "viscosity": [
+      "5W-30"
+    ],
+    "image": "texaco/prods-v-5w30.jpg",
+    "packaging": "1 л, 4 л, 20 л",
+    "description": [
+      "Синтетична малозольна (low SAPS) моторна олива для бензинових і дизельних двигунів легкових автомобілів, легких вантажівок і мікроавтобусів. Розроблена під вимоги VW 504.00/507.00 (LongLife III).",
+      "Низький вміст сірки та фосфору захищає сажові фільтри (DPF) і каталізатори, миючі присадки стримують утворення відкладень, а синтетична основа забезпечує захист при подовжених інтервалах заміни та легкий холодний пуск."
+    ],
+    "specifications": [
+      "ACEA C3, C2",
+      "API SN",
+      "BMW Longlife-04",
+      "Chrysler MS-11106",
+      "MB 229.31/229.51",
+      "Porsche C30",
+      "VW 504.00/507.00",
+      "VW 502.00/505.01",
+      "VW 503.00/503.01"
+    ]
+  },
+  {
+    "slug": "texaco-havoline-prods-m-5w-30",
+    "title": "Texaco Havoline ProDS M 5W-30",
+    "brand": "Texaco",
+    "type": "motor",
+    "viscosity": [
+      "5W-30"
+    ],
+    "image": "texaco/prods-m-5w30.jpg",
+    "packaging": "1 л, 4 л, 20 л",
+    "description": [
+      "Синтетична малозольна (low SAPS) моторна олива для бензинових і дизельних двигунів, зокрема Mercedes-Benz з вимогою MB 229.52 — жорсткішою за 229.51 щодо термоокисної стабільності.",
+      "Подовжує ресурс каталізаторів і сажових фільтрів, тримає двигун чистим, швидко прокачується при холодному пуску та має низьку витрату на угар."
+    ],
+    "specifications": [
+      "ACEA C3, C2",
+      "API SN",
+      "BMW Longlife-04",
+      "MB 229.52/229.51/229.31"
+    ]
+  },
+  {
+    "slug": "texaco-havoline-ultra-s-5w-40",
+    "title": "Texaco Havoline Ultra S 5W-40",
+    "brand": "Texaco",
+    "type": "motor",
+    "viscosity": [
+      "5W-40"
+    ],
+    "image": "texaco/ultra-s-5w40.jpg",
+    "packaging": "1 л, 4 л, 20 л",
+    "description": [
+      "Синтетична малозольна (low SAPS) моторна олива класу ACEA C3 для бензинових і дизельних двигунів легкових автомобілів і мікроавтобусів, у тому числі BMW, Mercedes-Benz, Renault, Hyundai та Porsche.",
+      "Мінімум золоутворюючих присадок захищає сажовий фільтр від забивання, знижений вміст сірки й фосфору подовжує ресурс каталізатора."
+    ],
+    "specifications": [
+      "ACEA C3",
+      "API SN/CF",
+      "GM dexos2 (ліцензія GB2C1204089)",
+      "GM-LL-A-025, GM-LL-B-025",
+      "BMW Longlife-04",
+      "MB 229.51/229.31",
+      "Porsche A40",
+      "Renault RN 0700/0710",
+      "VW 502.00/505.00/505.01",
+      "Ford WSS-M2C917-A"
+    ]
+  },
+  {
+    "slug": "texaco-starplex-ep-2",
+    "title": "Texaco Starplex EP 2",
+    "brand": "Texaco",
+    "type": "industrial",
+    "viscosity": [],
+    "image": "texaco/starplex-ep-2.jpg",
+    "packaging": "0,4 кг, 17 кг",
+    "description": [
+      "Високоефективне універсальне мастило на мінеральній основі з загущувачем із літієвого комплексу для кулькових і роликових підшипників, що працюють при підвищених температурах і навантаженнях, зокрема підшипників коліс і ходової частини. З 2018 року випускається також під назвою Delo Starplex EP 2.",
+      "Робоча температура від −30 до +140 °C (короткочасно до +180 °C), температура краплепадіння понад 250 °C. Механічно стабільне при вібраціях, захищає від корозії, зносу, пилу та води."
+    ],
+    "specifications": [
+      "NLGI 2",
+      "Загущувач: літієвий комплекс",
+      "В'язкість базової оливи при 40 °C: 220 мм²/с"
+    ]
+  },
+  {
+    "slug": "texaco-multifak-ep-2",
+    "title": "Texaco Multifak EP 2",
+    "brand": "Texaco",
+    "type": "industrial",
+    "viscosity": [],
+    "image": "texaco/multifak-ep-2.jpg",
+    "packaging": "0,4 кг, 17 кг",
+    "description": [
+      "Багатоцільове літієве мастило з EP-присадками для підшипників коліс і ходової частини автомобілів, сільськогосподарської, гірничої та будівельної техніки, промислових підшипників кочення.",
+      "Захищає від зносу під високим тиском, від вологи й окиснення, добре прокачується. Діапазон робочих температур від −30 до +130 °C."
+    ],
+    "specifications": [
+      "NLGI 2",
+      "DIN 51502: KP 2 K-30",
+      "ISO 6743-9: ISO-L-XCCEB 2"
+    ]
   }
 ]
