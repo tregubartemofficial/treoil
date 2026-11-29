@@ -23,7 +23,7 @@ const {
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const ogImage = new URL(image, Astro.site).href;
+const ogImage = new URL(image, Astro.site).href + "?v=2";
 const fullTitle =
   title === site.name ? `${site.name} — оливи та мастила з доставкою по Україні` : `${title} | ${site.name}`;
 ---
