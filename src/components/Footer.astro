@@ -18,7 +18,7 @@ const link = "text-footer-link no-underline hover:text-white hover:underline";
       <h2 class="text-base text-white">Контакти</h2>
       <address class="flex flex-col gap-2 not-italic">
         <a class={link} href={site.mapsUrl} target="_blank" rel="noopener">
-          {site.address.city}, {site.address.street}
+          м. {site.address.city}, {site.address.street}
         </a>
         {site.phones.map((p) => (
           <a class={link} href={p.href}>
